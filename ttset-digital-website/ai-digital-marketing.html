@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js" data-page-type="ai" data-content-group="AI Marketing" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ================================================================
+     TRACKING & CONSENT — keep these two scripts FIRST in <head>.
+     config.js : site settings, incl. GTM container ID (GTM-XXXXXXX).
+     consent.js: sets Google Consent Mode defaults (denied), then
+                 loads the Google Tag Manager container snippet.
+     The GA4 measurement ID (G-XXXXXXXXXX) is configured inside GTM,
+     NOT here — so there is no hard-coded GA4 tag on any page.
+     ================================================================ -->
+<script src="assets/js/config.js"></script>
+<script src="assets/js/consent.js"></script>
+<!-- End tracking & consent -->
+
+<title>AI in Digital Marketing | Practical AI Services — TTSET Digital</title>
+<meta name="description" content="How AI supports content creation, audience segmentation, predictive analytics, campaign optimisation, chatbots, automation and SEO, GEO and AEO — with human review. Services by TTSET Digital, Douala.">
+<!-- REPLACE the domain in canonical / og:url / images after deployment (see GITHUB-VERCEL-GUIDE.md) -->
+<link rel="canonical" href="https://your-site.vercel.app/ai-digital-marketing.html">
+<meta name="robots" content="index, follow">
+<meta name="author" content="TTSET Digital">
+<meta name="theme-color" content="#064e3b">
+
+<!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TTSET Digital">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="AI in Digital Marketing | Practical AI Services — TTSET Digital">
+<meta property="og:description" content="How AI supports content creation, audience segmentation, predictive analytics, campaign optimisation, chatbots, automation and SEO, GEO and AEO — with human review. Services by TTSET Digital, Douala.">
+<meta property="og:url" content="https://your-site.vercel.app/ai-digital-marketing.html">
+<meta property="og:image" content="https://your-site.vercel.app/assets/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TTSET Digital — Grow your business with digital marketing, data and AI">
+
+<!-- X (Twitter) card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI in Digital Marketing | Practical AI Services — TTSET Digital">
+<meta name="twitter:description" content="How AI supports content creation, audience segmentation, predictive analytics, campaign optimisation, chatbots, automation and SEO, GEO and AEO — with human review. Services by TTSET Digital, Douala.">
+<meta name="twitter:image" content="https://your-site.vercel.app/assets/images/og-image.jpg">
+
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Structured data (JSON-LD). Keep it consistent with the visible page content. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://your-site.vercel.app/#organization",
+      "name": "TTSET Digital",
+      "url": "https://your-site.vercel.app/",
+      "logo": "https://your-site.vercel.app/assets/images/logo-512.png",
+      "email": "info@ttsetglobal.com",
+      "description": "TTSET Digital is a digital marketing and technology agency in Douala, Cameroon, offering marketing strategy, social media, content, SEO, GEO and AEO, GA4 analytics, Google Tag Manager, paid advertising strategy, email marketing, AI-powered marketing and website development.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Douala",
+        "addressCountry": "CM"
+      },
+      "areaServed": "Cameroon",
+      "knowsAbout": [
+        "Digital marketing strategy",
+        "Social media marketing",
+        "Content creation and copywriting",
+        "SEO, GEO and AEO",
+        "GA4 and marketing analytics",
+        "Google Tag Manager implementation",
+        "Paid advertising strategy",
+        "Email marketing and automation",
+        "AI-powered digital marketing",
+        "Website design and development"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://your-site.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI in Digital Marketing",
+          "item": "https://your-site.vercel.app/ai-digital-marketing.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Will AI replace my marketing team?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. AI tools are good at producing drafts, summaries and patterns quickly, but they make mistakes and do not know your business like your team does. We use AI to support people, with humans responsible for strategy, accuracy and final approval."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my customer data safe when you use AI tools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We do not paste personal customer data into public AI tools. Where AI is used with business data, we choose tools with suitable privacy settings, remove or anonymise personal information and follow your data protection obligations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does AI-generated content hurt SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Search engines focus on whether content is helpful, accurate and original, not only on how it was produced. Unedited, generic AI text rarely meets that standard. We use AI for research and drafts, then edit, fact-check and add real expertise before publishing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this website use AI to answer my questions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This website does not include a chatbot or run AI analysis. The AI capabilities described on this page are services we can plan and implement for your business."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) — intentionally NOT active.
+     Without JavaScript, GA4 cannot run, and with "basic" consent mode we
+     do not load GTM before consent. Only uncomment if you add non-JavaScript
+     tags AND have a lawful basis to load them without consent:
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+-->
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-lg" aria-label="Main" data-nav="header">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/images/logo-mark.svg" alt="" width="40" height="40">
+        <span>TTSET Digital<small>Marketing · Data · AI</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto me-lg-3 mb-3 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="ai-digital-marketing.html" aria-current="page">AI Marketing</a></li>
+          <li class="nav-item"><a class="nav-link" href="insights.html">Insights</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-brand btn-sm px-3" href="contact.html" data-track="cta" data-track-zone="header">Free Consultation</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section class="page-hero">
+  <div class="container">
+    <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">AI in Digital Marketing</li></ol></nav>
+    <h1>AI in Digital Marketing</h1>
+    <p class="lead mb-0">How artificial intelligence (AI) can help your business create content, understand customers and improve campaigns — explained in simple business language.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6 reveal">
+        <p class="eyebrow">The basics</p>
+        <h2 class="section-title">What AI can — and cannot — do for marketing</h2>
+        <p class="lead">Artificial intelligence (AI) describes computer systems that can recognise patterns, make predictions or generate text and images.</p>
+        <p>In marketing, AI is most useful for saving time on repetitive work and finding patterns in large amounts of data. It is less reliable at judging what is true, appropriate or right for your brand. That is why every AI-supported service we offer includes human review.</p>
+        <div class="callout"><strong>Please note:</strong> this page describes services and capabilities that TTSET Digital can provide. This static website does not run AI analysis, generate content or provide a live chatbot.</div>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="img-frame"><img src="assets/images/ai-marketing.svg" width="800" height="450" alt="Illustration of AI connected to four marketing tasks: content ideas, segmentation, automation and forecasting" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head text-center mb-5 reveal">
+      <p class="eyebrow">Capabilities</p>
+      <h2 class="section-title">Seven ways AI can support your marketing</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 reveal">
+        <article class="card-soft">
+          <span class="icon-box" aria-hidden="true"><i class="bi bi-lightbulb"></i></span>
+          <h3 class="h4">Content ideas and content creation</h3>
+          <p><strong>What it means:</strong> AI tools can suggest topics, outlines, headlines and first drafts based on the questions your customers ask.</p>
+          <p class="text-muted-2 mb-0"><strong class="text-body">How we can help:</strong> We build prompt libraries and content workflows for your team. AI produces options and drafts; our writers edit them for accuracy, local context and your brand voice before anything is published.</p>
+        </article>
+      </div>
+      <div class="col-md-6 reveal">
+        <article class="card-soft">
+          <span class="icon-box" aria-hidden="true"><i class="bi bi-people"></i></span>
+          <h3 class="h4">Audience segmentation and personalisation</h3>
+          <p><strong>What it means:</strong> AI can find groups of customers with similar behaviour or interests, so messages can be more relevant.</p>
+          <p class="text-muted-2 mb-0"><strong class="text-body">How we can help:</strong> We analyse anonymised or aggregated data (for example email engagement or website behaviour) to define segments, then plan tailored content and offers for each one.</p>
+        </article>
+      </div>
+      <div class="col-md-6 reveal">
+        <article class="card-soft">
+          <span class="icon-box" aria-hidden="true"><i class="bi bi-graph-up-arrow"></i></span>
+          <h3 class="h4">Predictive analytics</h3>
+          <p><strong>What it means:</strong> Predictive models estimate what may happen next — for example which leads are more likely to become customers, or when demand usually rises.</p>
+          <p class="text-muted-2 mb-0"><strong class="text-body">How we can help:</strong> We help you prepare clean data, use tools such as GA4 predictive metrics where your data qualifies, and build simple forecasting models in tools like Python or spreadsheets. Predictions are estimates, not guarantees.</p>
+        </article>
+      </div>
+      <div class="col-md-6 reveal">
+        <article class="card-soft">
+          <span class="icon-box" aria-hidden="true"><i class="bi bi-sliders"></i></span>
+          <h3 class="h4">Campaign optimisation</h3>
+          <p><strong>What it means:</strong> Advertising platforms use machine learning to adjust bids and audiences. AI can also help compare many versions of an advert.</p>
+          <p class="text-muted-2 mb-0"><strong class="text-body">How we can help:</strong> We set up reliable conversion tracking so platform algorithms learn from the right signals, design structured A/B tests and review results with your team.</p>
+        </article>
+      </div>
+      <div class="col-md-6 reveal">
+        <article class="card-soft">
+          <span class="icon-box" aria-hidden="true"><i class="bi bi-chat-dots"></i></span>
+          <h3 class="h4">Chatbots and customer support</h3>
+          <p><strong>What it means:</strong> Chatbots can answer common questions at any time and pass complex requests to a person.</p>
+          <p class="text-muted-2 mb-0"><strong class="text-body">How we can help:</strong> We plan conversation flows, write approved answers, choose suitable tools (for example for website chat or WhatsApp Business) and make sure customers can always reach a human. Note: this website does not include a chatbot.</p>
+        </article>
+      </div>
+      <div class="col-md-6 reveal">
+        <article class="card-soft">
+          <span class="icon-box" aria-hidden="true"><i class="bi bi-diagram-3"></i></span>
+          <h3 class="h4">Marketing automation</h3>
+          <p><strong>What it means:</strong> Automation sends the right message at the right time — such as a welcome email, an appointment reminder or a follow-up after an enquiry.</p>
+          <p class="text-muted-2 mb-0"><strong class="text-body">How we can help:</strong> We map your customer journey, then build automated email or messaging sequences with clear consent, simple rules and regular performance reviews.</p>
+        </article>
+      </div>
+      <div class="col-md-6 reveal">
+        <article class="card-soft">
+          <span class="icon-box" aria-hidden="true"><i class="bi bi-search"></i></span>
+          <h3 class="h4">SEO, GEO and AEO</h3>
+          <p><strong>What it means:</strong> People increasingly ask AI assistants and search engines direct questions. Clear, well-structured content helps both understand your business.</p>
+          <p class="text-muted-2 mb-0"><strong class="text-body">How we can help:</strong> We research the questions your customers ask, create concise answer-focused content, add structured data and keep your business information consistent across the web. No one can guarantee AI citations or rankings.</p>
+        </article>
+      </div>
+      <div class="col-md-6 reveal">
+        <div class="card-soft d-flex flex-column justify-content-center bg-brand-soft" data-track-zone="ai-card">
+          <h3 class="h4">Explore AI for your business</h3>
+          <p class="text-muted-2">We start with a short AI readiness review: your goals, data, tools, team skills and privacy needs.</p>
+          <div><a class="btn btn-brand" href="contact.html?service=ai" data-track="service-enquiry" data-service="AI-powered digital marketing">Enquire about AI marketing <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-5 reveal">
+        <p class="eyebrow">Responsible AI</p>
+        <h2 class="section-title">Our principles for using AI</h2>
+        <p class="lead">AI should make your marketing better and faster — without risking accuracy, trust or privacy.</p>
+      </div>
+      <div class="col-lg-7 reveal">
+        <ul class="check-list">
+          <li><strong>Human review:</strong> a person checks every AI-assisted output before it is published or used for decisions.</li>
+          <li><strong>Accuracy:</strong> facts, figures and claims are verified against reliable sources.</li>
+          <li><strong>Privacy:</strong> personal customer data is not entered into public AI tools.</li>
+          <li><strong>Transparency:</strong> we tell clients where and how AI is used in their projects.</li>
+          <li><strong>Fairness:</strong> we watch for biased or inappropriate outputs, especially in audience targeting.</li>
+          <li><strong>Local relevance:</strong> AI drafts are adapted to local language, culture and context.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2 class="section-title">AI marketing questions</h2>
+        <p class="lead">Want a deeper dive? Read <a href="articles/practical-ai-in-marketing.html">our practical guide to AI in marketing</a>.</p>
+      </div>
+      <div class="col-lg-8 reveal">
+    <div class="accordion faq" id="aiFaq" data-faq="ai">
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="aiFaq-h0">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aiFaq-c0" aria-expanded="false" aria-controls="aiFaq-c0">Will AI replace my marketing team?</button>
+        </h3>
+        <div id="aiFaq-c0" class="accordion-collapse collapse" aria-labelledby="aiFaq-h0" data-bs-parent="#aiFaq">
+          <div class="accordion-body">No. AI tools are good at producing drafts, summaries and patterns quickly, but they make mistakes and do not know your business like your team does. We use AI to support people, with humans responsible for strategy, accuracy and final approval.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="aiFaq-h1">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aiFaq-c1" aria-expanded="false" aria-controls="aiFaq-c1">Is my customer data safe when you use AI tools?</button>
+        </h3>
+        <div id="aiFaq-c1" class="accordion-collapse collapse" aria-labelledby="aiFaq-h1" data-bs-parent="#aiFaq">
+          <div class="accordion-body">We do not paste personal customer data into public AI tools. Where AI is used with business data, we choose tools with suitable privacy settings, remove or anonymise personal information and follow your data protection obligations.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="aiFaq-h2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aiFaq-c2" aria-expanded="false" aria-controls="aiFaq-c2">Does AI-generated content hurt SEO?</button>
+        </h3>
+        <div id="aiFaq-c2" class="accordion-collapse collapse" aria-labelledby="aiFaq-h2" data-bs-parent="#aiFaq">
+          <div class="accordion-body">Search engines focus on whether content is helpful, accurate and original, not only on how it was produced. Unedited, generic AI text rarely meets that standard. We use AI for research and drafts, then edit, fact-check and add real expertise before publishing.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="aiFaq-h3">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aiFaq-c3" aria-expanded="false" aria-controls="aiFaq-c3">Does this website use AI to answer my questions?</button>
+        </h3>
+        <div id="aiFaq-c3" class="accordion-collapse collapse" aria-labelledby="aiFaq-h3" data-bs-parent="#aiFaq">
+          <div class="accordion-body">No. This website does not include a chatbot or run AI analysis. The AI capabilities described on this page are services we can plan and implement for your business.</div>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container">
+    <div class="cta-band reveal" data-track-zone="cta-band">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <h2>Ready to use AI responsibly in your marketing?</h2>
+          <p class="mb-0">Book a free consultation to discuss where AI can save time and improve results for your team.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a class="btn btn-dark btn-lg" href="contact.html" data-track="cta">Start Your Digital Growth <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" data-track-zone="footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <a class="d-inline-flex align-items-center gap-2 mb-3 text-decoration-none" href="index.html">
+          <img src="assets/images/logo-mark.svg" alt="" width="40" height="40">
+          <span class="brand-text">TTSET Digital</span>
+        </a>
+        <p>A digital marketing and technology agency in Douala, Cameroon. We help businesses grow with clear strategy, useful content, measurable data and responsible AI.</p>
+        <ul class="social-links">
+            <li><a href="https://www.linkedin.com/" data-social="linkedin" aria-label="LinkedIn (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.facebook.com/" data-social="facebook" aria-label="Facebook (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-facebook" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.instagram.com/" data-social="instagram" aria-label="Instagram (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
+            <li><a href="https://x.com/" data-social="x" aria-label="X (Twitter) (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <nav aria-label="Footer: company" data-nav="footer">
+          <h2>Company</h2>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="ai-digital-marketing.html">AI in marketing</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy policy</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="col-6 col-lg-3">
+        <nav aria-label="Footer: services" data-nav="footer">
+          <h2>Services</h2>
+          <ul>
+              <li><a href="services.html#strategy">Digital marketing strategy</a></li>
+              <li><a href="services.html#social">Social media marketing</a></li>
+              <li><a href="services.html#content">Content creation and copywriting</a></li>
+              <li><a href="services.html#seo-geo-aeo">SEO, GEO and AEO</a></li>
+              <li><a href="services.html#analytics">GA4 and marketing analytics</a></li>
+              <li><a href="services.html#gtm">Google Tag Manager implementation</a></li>
+              <li><a href="services.html">All services</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="col-lg-3">
+        <h2>Contact</h2>
+        <ul>
+          <li><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:info@ttsetglobal.com" data-config="email">info@ttsetglobal.com</a></li>
+          <li data-config="phone-wrap" hidden><i class="bi bi-telephone me-2" aria-hidden="true"></i><a href="#">Phone</a></li>
+          <li><i class="bi bi-geo-alt me-2" aria-hidden="true"></i><span data-config="location">Douala, Cameroon</span></li>
+          <li><i class="bi bi-shield-lock me-2" aria-hidden="true"></i><button type="button" class="btn-footer-link" data-consent-open>Cookie settings</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="mb-0">&copy; <span data-year>2026</span> TTSET Digital. All rights reserved.</p>
+      <p class="mb-0">Sample demonstration website for GA4 and Google Tag Manager.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+<script src="assets/js/tracking.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

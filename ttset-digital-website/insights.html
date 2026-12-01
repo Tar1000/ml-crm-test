@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js" data-page-type="insights" data-content-group="Insights" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ================================================================
+     TRACKING & CONSENT — keep these two scripts FIRST in <head>.
+     config.js : site settings, incl. GTM container ID (GTM-XXXXXXX).
+     consent.js: sets Google Consent Mode defaults (denied), then
+                 loads the Google Tag Manager container snippet.
+     The GA4 measurement ID (G-XXXXXXXXXX) is configured inside GTM,
+     NOT here — so there is no hard-coded GA4 tag on any page.
+     ================================================================ -->
+<script src="assets/js/config.js"></script>
+<script src="assets/js/consent.js"></script>
+<!-- End tracking & consent -->
+
+<title>Insights | Marketing, Analytics &amp; AI Guides — TTSET Digital</title>
+<meta name="description" content="Sample guides from TTSET Digital on Google Analytics 4, SEO, GEO and AEO, and practical AI in marketing, plus a free GA4 tracking plan template.">
+<!-- REPLACE the domain in canonical / og:url / images after deployment (see GITHUB-VERCEL-GUIDE.md) -->
+<link rel="canonical" href="https://your-site.vercel.app/insights.html">
+<meta name="robots" content="index, follow">
+<meta name="author" content="TTSET Digital">
+<meta name="theme-color" content="#064e3b">
+
+<!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TTSET Digital">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Insights | Marketing, Analytics &amp; AI Guides — TTSET Digital">
+<meta property="og:description" content="Sample guides from TTSET Digital on Google Analytics 4, SEO, GEO and AEO, and practical AI in marketing, plus a free GA4 tracking plan template.">
+<meta property="og:url" content="https://your-site.vercel.app/insights.html">
+<meta property="og:image" content="https://your-site.vercel.app/assets/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TTSET Digital — Grow your business with digital marketing, data and AI">
+
+<!-- X (Twitter) card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Insights | Marketing, Analytics &amp; AI Guides — TTSET Digital">
+<meta name="twitter:description" content="Sample guides from TTSET Digital on Google Analytics 4, SEO, GEO and AEO, and practical AI in marketing, plus a free GA4 tracking plan template.">
+<meta name="twitter:image" content="https://your-site.vercel.app/assets/images/og-image.jpg">
+
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Structured data (JSON-LD). Keep it consistent with the visible page content. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://your-site.vercel.app/#organization",
+      "name": "TTSET Digital",
+      "url": "https://your-site.vercel.app/",
+      "logo": "https://your-site.vercel.app/assets/images/logo-512.png",
+      "email": "info@ttsetglobal.com",
+      "description": "TTSET Digital is a digital marketing and technology agency in Douala, Cameroon, offering marketing strategy, social media, content, SEO, GEO and AEO, GA4 analytics, Google Tag Manager, paid advertising strategy, email marketing, AI-powered marketing and website development.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Douala",
+        "addressCountry": "CM"
+      },
+      "areaServed": "Cameroon",
+      "knowsAbout": [
+        "Digital marketing strategy",
+        "Social media marketing",
+        "Content creation and copywriting",
+        "SEO, GEO and AEO",
+        "GA4 and marketing analytics",
+        "Google Tag Manager implementation",
+        "Paid advertising strategy",
+        "Email marketing and automation",
+        "AI-powered digital marketing",
+        "Website design and development"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://your-site.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://your-site.vercel.app/insights.html"
+        }
+      ]
+    },
+    {
+      "@type": "Blog",
+      "name": "TTSET Digital Insights",
+      "url": "https://your-site.vercel.app/insights.html",
+      "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "headline": "GA4 for Small Businesses: What to Measure First",
+          "url": "https://your-site.vercel.app/articles/ga4-for-small-businesses.html",
+          "datePublished": "2026-09-15"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "SEO, GEO and AEO Explained: Being Found by Search Engines and AI",
+          "url": "https://your-site.vercel.app/articles/seo-geo-aeo-explained.html",
+          "datePublished": "2026-10-06"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Practical Ways to Use AI in Your Marketing Without Losing Your Brand Voice",
+          "url": "https://your-site.vercel.app/articles/practical-ai-in-marketing.html",
+          "datePublished": "2026-11-03"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) — intentionally NOT active.
+     Without JavaScript, GA4 cannot run, and with "basic" consent mode we
+     do not load GTM before consent. Only uncomment if you add non-JavaScript
+     tags AND have a lawful basis to load them without consent:
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+-->
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-lg" aria-label="Main" data-nav="header">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/images/logo-mark.svg" alt="" width="40" height="40">
+        <span>TTSET Digital<small>Marketing · Data · AI</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto me-lg-3 mb-3 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="ai-digital-marketing.html">AI Marketing</a></li>
+          <li class="nav-item"><a class="nav-link" href="insights.html" aria-current="page">Insights</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-brand btn-sm px-3" href="contact.html" data-track="cta" data-track-zone="header">Free Consultation</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section class="page-hero">
+  <div class="container">
+    <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Insights</li></ol></nav>
+    <p><span class="sample-label"><i class="bi bi-info-circle" aria-hidden="true"></i> Sample content for demonstration</span></p><h1>Insights</h1>
+    <p class="lead mb-0">Practical guides on digital marketing, analytics and AI for growing businesses.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <p class="text-muted-2 mb-4 reveal">The articles below are sample content written for this GA4 demonstration website. Replace them with your own articles before publishing.</p>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card-soft card-hover article-card position-relative">
+          <div class="img-frame"><img src="assets/images/article-ga4.svg" width="800" height="450" alt="Illustration of an analytics card showing visitors, engagement and enquiries with a rising trend line" loading="lazy"></div>
+          <div class="article-meta mb-2"><span class="sample-label">Sample article</span><time datetime="2026-09-15">15 September 2026</time></div>
+          <h3 class="h5"><a class="stretched-link text-decoration-none text-reset" href="articles/ga4-for-small-businesses.html">GA4 for Small Businesses: What to Measure First</a></h3>
+          <p class="text-muted-2 mb-0">A beginner-friendly plan for Google Analytics 4: the five questions to answer first, the events that matter and how to avoid common mistakes.</p>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card-soft card-hover article-card position-relative">
+          <div class="img-frame"><img src="assets/images/article-seo-geo-aeo.svg" width="800" height="450" alt="Illustration of a search bar and search results next to an AI answer card that cites a source" loading="lazy"></div>
+          <div class="article-meta mb-2"><span class="sample-label">Sample article</span><time datetime="2026-10-06">6 October 2026</time></div>
+          <h3 class="h5"><a class="stretched-link text-decoration-none text-reset" href="articles/seo-geo-aeo-explained.html">SEO, GEO and AEO Explained: Being Found by Search Engines and AI</a></h3>
+          <p class="text-muted-2 mb-0">What search engine, generative engine and answer engine optimisation mean, how they differ, and practical steps any business can take.</p>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card-soft card-hover article-card position-relative">
+          <div class="img-frame"><img src="assets/images/article-ai-marketing.svg" width="800" height="450" alt="Illustration of an AI spark connected to content ideas, segmentation, automation and forecasting" loading="lazy"></div>
+          <div class="article-meta mb-2"><span class="sample-label">Sample article</span><time datetime="2026-11-03">3 November 2026</time></div>
+          <h3 class="h5"><a class="stretched-link text-decoration-none text-reset" href="articles/practical-ai-in-marketing.html">Practical Ways to Use AI in Your Marketing Without Losing Your Brand Voice</a></h3>
+          <p class="text-muted-2 mb-0">Realistic uses of AI for content, customer insight and automation — plus a simple review process to keep your marketing accurate and on-brand.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="row g-4 align-items-center reveal">
+      <div class="col-lg-8">
+        <p class="eyebrow">Free resource</p>
+        <h2 class="section-title">GA4 tracking plan template</h2>
+        <p class="lead mb-0">Download the tracking plan used on this website: every event name, trigger and parameter, in a simple CSV file you can open in Excel or Google Sheets.</p>
+      </div>
+      <div class="col-lg-4 text-lg-end">
+        <a class="btn btn-brand btn-lg" href="downloads/ga4-tracking-plan.csv" download>Download CSV <i class="bi bi-download" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container">
+    <div class="cta-band reveal" data-track-zone="cta-band">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <h2>Ready to grow with digital marketing, data and AI?</h2>
+          <p class="mb-0">Book a free, no-obligation consultation. We will look at your goals and suggest practical next steps.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a class="btn btn-dark btn-lg" href="contact.html" data-track="cta">Start Your Digital Growth <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" data-track-zone="footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <a class="d-inline-flex align-items-center gap-2 mb-3 text-decoration-none" href="index.html">
+          <img src="assets/images/logo-mark.svg" alt="" width="40" height="40">
+          <span class="brand-text">TTSET Digital</span>
+        </a>
+        <p>A digital marketing and technology agency in Douala, Cameroon. We help businesses grow with clear strategy, useful content, measurable data and responsible AI.</p>
+        <ul class="social-links">
+            <li><a href="https://www.linkedin.com/" data-social="linkedin" aria-label="LinkedIn (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.facebook.com/" data-social="facebook" aria-label="Facebook (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-facebook" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.instagram.com/" data-social="instagram" aria-label="Instagram (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
+            <li><a href="https://x.com/" data-social="x" aria-label="X (Twitter) (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <nav aria-label="Footer: company" data-nav="footer">
+          <h2>Company</h2>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="ai-digital-marketing.html">AI in marketing</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy policy</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="col-6 col-lg-3">
+        <nav aria-label="Footer: services" data-nav="footer">
+          <h2>Services</h2>
+          <ul>
+              <li><a href="services.html#strategy">Digital marketing strategy</a></li>
+              <li><a href="services.html#social">Social media marketing</a></li>
+              <li><a href="services.html#content">Content creation and copywriting</a></li>
+              <li><a href="services.html#seo-geo-aeo">SEO, GEO and AEO</a></li>
+              <li><a href="services.html#analytics">GA4 and marketing analytics</a></li>
+              <li><a href="services.html#gtm">Google Tag Manager implementation</a></li>
+              <li><a href="services.html">All services</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="col-lg-3">
+        <h2>Contact</h2>
+        <ul>
+          <li><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:info@ttsetglobal.com" data-config="email">info@ttsetglobal.com</a></li>
+          <li data-config="phone-wrap" hidden><i class="bi bi-telephone me-2" aria-hidden="true"></i><a href="#">Phone</a></li>
+          <li><i class="bi bi-geo-alt me-2" aria-hidden="true"></i><span data-config="location">Douala, Cameroon</span></li>
+          <li><i class="bi bi-shield-lock me-2" aria-hidden="true"></i><button type="button" class="btn-footer-link" data-consent-open>Cookie settings</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="mb-0">&copy; <span data-year>2026</span> TTSET Digital. All rights reserved.</p>
+      <p class="mb-0">Sample demonstration website for GA4 and Google Tag Manager.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+<script src="assets/js/tracking.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

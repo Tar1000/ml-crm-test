@@ -1,0 +1,27 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE settings
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# Vercel local folder (created by the Vercel CLI)
+.vercel
+
+# Environment / secret files — never commit these
+.env
+.env.*
+*.pem
+*.key
+
+# Node (only if you add tooling later)
+node_modules/
+npm-debug.log*
+
+# Logs and temporary files
+*.log
+tmp/

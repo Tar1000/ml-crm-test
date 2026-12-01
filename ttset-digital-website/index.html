@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js" data-page-type="home" data-content-group="Home" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ================================================================
+     TRACKING & CONSENT — keep these two scripts FIRST in <head>.
+     config.js : site settings, incl. GTM container ID (GTM-XXXXXXX).
+     consent.js: sets Google Consent Mode defaults (denied), then
+                 loads the Google Tag Manager container snippet.
+     The GA4 measurement ID (G-XXXXXXXXXX) is configured inside GTM,
+     NOT here — so there is no hard-coded GA4 tag on any page.
+     ================================================================ -->
+<script src="assets/js/config.js"></script>
+<script src="assets/js/consent.js"></script>
+<!-- End tracking & consent -->
+
+<title>TTSET Digital | Digital Marketing, Data &amp; AI Agency in Douala</title>
+<meta name="description" content="TTSET Digital is a Douala-based digital marketing agency offering strategy, social media, SEO, GEO and AEO, GA4 analytics, Google Tag Manager, email marketing, AI-powered marketing and websites.">
+<!-- REPLACE the domain in canonical / og:url / images after deployment (see GITHUB-VERCEL-GUIDE.md) -->
+<link rel="canonical" href="https://your-site.vercel.app/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="TTSET Digital">
+<meta name="theme-color" content="#064e3b">
+
+<!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TTSET Digital">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="TTSET Digital | Digital Marketing, Data &amp; AI Agency in Douala">
+<meta property="og:description" content="TTSET Digital is a Douala-based digital marketing agency offering strategy, social media, SEO, GEO and AEO, GA4 analytics, Google Tag Manager, email marketing, AI-powered marketing and websites.">
+<meta property="og:url" content="https://your-site.vercel.app/">
+<meta property="og:image" content="https://your-site.vercel.app/assets/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TTSET Digital — Grow your business with digital marketing, data and AI">
+
+<!-- X (Twitter) card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TTSET Digital | Digital Marketing, Data &amp; AI Agency in Douala">
+<meta name="twitter:description" content="TTSET Digital is a Douala-based digital marketing agency offering strategy, social media, SEO, GEO and AEO, GA4 analytics, Google Tag Manager, email marketing, AI-powered marketing and websites.">
+<meta name="twitter:image" content="https://your-site.vercel.app/assets/images/og-image.jpg">
+
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Structured data (JSON-LD). Keep it consistent with the visible page content. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://your-site.vercel.app/#organization",
+      "name": "TTSET Digital",
+      "url": "https://your-site.vercel.app/",
+      "logo": "https://your-site.vercel.app/assets/images/logo-512.png",
+      "email": "info@ttsetglobal.com",
+      "description": "TTSET Digital is a digital marketing and technology agency in Douala, Cameroon, offering marketing strategy, social media, content, SEO, GEO and AEO, GA4 analytics, Google Tag Manager, paid advertising strategy, email marketing, AI-powered marketing and website development.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Douala",
+        "addressCountry": "CM"
+      },
+      "areaServed": "Cameroon",
+      "knowsAbout": [
+        "Digital marketing strategy",
+        "Social media marketing",
+        "Content creation and copywriting",
+        "SEO, GEO and AEO",
+        "GA4 and marketing analytics",
+        "Google Tag Manager implementation",
+        "Paid advertising strategy",
+        "Email marketing and automation",
+        "AI-powered digital marketing",
+        "Website design and development"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://your-site.vercel.app/#website",
+      "url": "https://your-site.vercel.app/",
+      "name": "TTSET Digital",
+      "publisher": {
+        "@id": "https://your-site.vercel.app/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does a digital marketing agency do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A digital marketing agency helps a business attract, convert and keep customers online. This usually includes strategy, social media, content, search optimisation, advertising, email marketing, websites and measuring results with analytics."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Google Analytics 4 and why does my business need it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google Analytics 4 (GA4) is a free tool from Google that shows how people find and use your website: where visitors come from, which pages they view and which actions they take, such as sending an enquiry. It helps you see which marketing activities are working."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between SEO, GEO and AEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SEO (search engine optimisation) helps your pages appear in search results. GEO (generative engine optimisation) helps AI tools such as chat assistants understand and accurately describe your business. AEO (answer engine optimisation) structures content as clear answers to the questions customers ask. All three rely on accurate, helpful and well-organised content."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you measure the results of a marketing campaign?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree goals first, such as enquiries or sales, then track the actions that matter with Google Tag Manager and GA4. Campaign links are tagged so each channel can be compared. We report on trends and what to improve, rather than promising specific results."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) — intentionally NOT active.
+     Without JavaScript, GA4 cannot run, and with "basic" consent mode we
+     do not load GTM before consent. Only uncomment if you add non-JavaScript
+     tags AND have a lawful basis to load them without consent:
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+-->
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-lg" aria-label="Main" data-nav="header">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/images/logo-mark.svg" alt="" width="40" height="40">
+        <span>TTSET Digital<small>Marketing · Data · AI</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto me-lg-3 mb-3 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="ai-digital-marketing.html">AI Marketing</a></li>
+          <li class="nav-item"><a class="nav-link" href="insights.html">Insights</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-brand btn-sm px-3" href="contact.html" data-track="cta" data-track-zone="header">Free Consultation</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" data-track-zone="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <p class="hero-badge"><span>Douala</span> Digital marketing &amp; technology agency</p>
+        <h1>Grow Your Business with Digital Marketing, <span class="highlight">Data and AI.</span></h1>
+        <p class="lead mt-4">We plan, create and measure marketing that brings you real enquiries — and we show you exactly what is working, with Google Analytics 4.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a class="btn btn-accent btn-lg" href="contact.html" data-track="cta">Get a Free Consultation <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          <a class="btn btn-outline-light btn-lg" href="services.html" data-track="cta">Explore Our Services</a>
+        </div>
+        <ul class="hero-points">
+          <li><i class="bi bi-check2-circle" aria-hidden="true"></i>Strategy first</li>
+          <li><i class="bi bi-check2-circle" aria-hidden="true"></i>Measurable results</li>
+          <li><i class="bi bi-check2-circle" aria-hidden="true"></i>Responsible AI</li>
+        </ul>
+      </div>
+      <div class="col-lg-6 hero-visual">
+        <img src="assets/images/hero-analytics.svg" width="560" height="460" alt="Illustration of a marketing analytics dashboard with traffic, channel and enquiry charts" fetchpriority="high">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== INTRO ===================== -->
+<section class="section">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6 reveal">
+        <p class="eyebrow">Who we are</p>
+        <h2 class="section-title">A Douala agency that connects creativity with clear data</h2>
+        <p class="lead">TTSET Digital is a digital marketing and technology agency in Douala, Cameroon. We help small and growing businesses, training institutions and organisations build a stronger online presence and understand what their marketing achieves.</p>
+        <p class="text-muted-2">We combine marketing strategy, content, search optimisation, analytics and practical AI tools. Every project starts with your business goals and ends with measurement you can understand.</p>
+        <a class="btn-link-arrow" href="about.html">More about TTSET Digital <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+      </div>
+      <div class="col-lg-6">
+        <div class="row g-3">
+          <div class="col-sm-6 reveal"><div class="card-soft"><span class="icon-box" aria-hidden="true"><i class="bi bi-lightbulb"></i></span><h3 class="h5">Marketing</h3><p class="text-muted-2 mb-0">Strategy, social media, content and campaigns that speak to your customers.</p></div></div>
+          <div class="col-sm-6 reveal"><div class="card-soft"><span class="icon-box accent" aria-hidden="true"><i class="bi bi-graph-up-arrow"></i></span><h3 class="h5">Data</h3><p class="text-muted-2 mb-0">GA4, Google Tag Manager and reports that show what drives enquiries.</p></div></div>
+          <div class="col-sm-6 reveal"><div class="card-soft"><span class="icon-box accent" aria-hidden="true"><i class="bi bi-stars"></i></span><h3 class="h5">AI</h3><p class="text-muted-2 mb-0">Responsible AI tools that speed up research, content and analysis.</p></div></div>
+          <div class="col-sm-6 reveal"><div class="card-soft"><span class="icon-box" aria-hidden="true"><i class="bi bi-code-slash"></i></span><h3 class="h5">Technology</h3><p class="text-muted-2 mb-0">Fast, accessible websites with tracking built in from day one.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FEATURED SERVICES ===================== -->
+<section class="section section-alt" id="services">
+  <div class="container">
+    <div class="section-head text-center mb-5 reveal">
+      <p class="eyebrow">What we do</p>
+      <h2 class="section-title">Featured services</h2>
+      <p class="lead section-intro">From the first strategy session to monthly reporting, we cover the full digital marketing journey.</p>
+    </div>
+    <div class="row g-4">
+        <div class="col-md-6 col-lg-4 reveal">
+          <article class="card-soft card-hover service-card position-relative">
+            <span class="icon-box" aria-hidden="true"><i class="bi bi-compass"></i></span>
+            <h3>Digital marketing strategy</h3>
+            <p>A clear, written plan that connects your business goals to the right audiences, channels, messages and measurements.</p>
+            <a class="stretched-link btn-link-arrow" href="services.html#strategy" data-track="service-card" data-service="Digital marketing strategy">Learn more<span class="visually-hidden"> about Digital marketing strategy</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <article class="card-soft card-hover service-card position-relative">
+            <span class="icon-box" aria-hidden="true"><i class="bi bi-people"></i></span>
+            <h3>Social media marketing</h3>
+            <p>Planning, publishing and community management on the platforms your customers actually use, such as Facebook, Instagram, LinkedIn and TikTok.</p>
+            <a class="stretched-link btn-link-arrow" href="services.html#social" data-track="service-card" data-service="Social media marketing">Learn more<span class="visually-hidden"> about Social media marketing</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <article class="card-soft card-hover service-card position-relative">
+            <span class="icon-box" aria-hidden="true"><i class="bi bi-search"></i></span>
+            <h3>SEO, GEO and AEO</h3>
+            <p>Search engine optimisation (SEO), generative engine optimisation (GEO) and answer engine optimisation (AEO) help people — and AI assistants — find and understand your business.</p>
+            <a class="stretched-link btn-link-arrow" href="services.html#seo-geo-aeo" data-track="service-card" data-service="SEO, GEO and AEO">Learn more<span class="visually-hidden"> about SEO, GEO and AEO</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <article class="card-soft card-hover service-card position-relative">
+            <span class="icon-box" aria-hidden="true"><i class="bi bi-bar-chart-line"></i></span>
+            <h3>GA4 and marketing analytics</h3>
+            <p>Google Analytics 4 (GA4) setup, event tracking, key events and easy-to-read reports that show what your marketing is achieving.</p>
+            <a class="stretched-link btn-link-arrow" href="services.html#analytics" data-track="service-card" data-service="GA4 and marketing analytics">Learn more<span class="visually-hidden"> about GA4 and marketing analytics</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <article class="card-soft card-hover service-card position-relative">
+            <span class="icon-box" aria-hidden="true"><i class="bi bi-stars"></i></span>
+            <h3>AI-powered digital marketing</h3>
+            <p>Practical use of AI tools to speed up research, content drafts, audience analysis and reporting — always with human review.</p>
+            <a class="stretched-link btn-link-arrow" href="services.html#ai" data-track="service-card" data-service="AI-powered digital marketing">Learn more<span class="visually-hidden"> about AI-powered digital marketing</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <article class="card-soft card-hover service-card position-relative">
+            <span class="icon-box" aria-hidden="true"><i class="bi bi-window-stack"></i></span>
+            <h3>Website design and development</h3>
+            <p>Fast, mobile-friendly websites and landing pages designed to turn visitors into enquiries — with tracking built in.</p>
+            <a class="stretched-link btn-link-arrow" href="services.html#web" data-track="service-card" data-service="Website design and development">Learn more<span class="visually-hidden"> about Website design and development</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+    </div>
+    <div class="text-center mt-5" data-track-zone="services-section">
+      <a class="btn btn-outline-brand btn-lg" href="services.html" data-track="cta">View all 10 services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY CHOOSE US ===================== -->
+<section class="section">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5 reveal">
+        <p class="eyebrow">Why choose us</p>
+        <h2 class="section-title">Marketing you can measure and explain</h2>
+        <p class="lead">Many businesses post, advertise and build websites without knowing what works. We make measurement part of every project.</p>
+        <div class="img-frame mt-4"><img src="assets/images/about-roadmap.svg" width="800" height="450" alt="Illustration of a four-step growth roadmap: discover, plan, launch and measure" loading="lazy"></div>
+      </div>
+      <div class="col-lg-7">
+        <div class="row g-4">
+          <div class="col-md-6 reveal"><div class="value-tile"><h3>Measurement built in</h3><p>We set up GA4 and Google Tag Manager properly, so you can see which channels bring enquiries.</p></div></div>
+          <div class="col-md-6 reveal"><div class="value-tile"><h3>Local understanding</h3><p>We know the Cameroonian market, local platforms and how customers here search, compare and buy.</p></div></div>
+          <div class="col-md-6 reveal"><div class="value-tile"><h3>Honest advice</h3><p>No guaranteed rankings or inflated promises — just clear goals, realistic plans and regular reviews.</p></div></div>
+          <div class="col-md-6 reveal"><div class="value-tile"><h3>Responsible AI</h3><p>We use AI to work faster, with human review, fact-checking and respect for privacy.</p></div></div>
+          <div class="col-md-6 reveal"><div class="value-tile"><h3>Privacy-aware tracking</h3><p>Consent-based analytics with no personal information sent to Google Analytics.</p></div></div>
+          <div class="col-md-6 reveal"><div class="value-tile"><h3>Knowledge transfer</h3><p>We explain what we do and train your team, so you are never dependent on a black box.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HOW WE WORK ===================== -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head text-center mb-5 reveal">
+      <p class="eyebrow">How we work</p>
+      <h2 class="section-title">A simple four-step process</h2>
+      <p class="lead section-intro">Clear stages, agreed goals and regular check-ins — so you always know what happens next.</p>
+    </div>
+    <ol class="row g-4 list-unstyled">
+      <li class="col-md-6 col-lg-3 step reveal"><div class="step-number" aria-hidden="true">1</div><h3>Discover</h3><p>We learn about your business, customers, competitors and current marketing, and review any existing data.</p></li>
+      <li class="col-md-6 col-lg-3 step reveal"><div class="step-number" aria-hidden="true">2</div><h3>Plan</h3><p>We agree goals, audiences, channels and a measurement plan that defines what success looks like.</p></li>
+      <li class="col-md-6 col-lg-3 step reveal"><div class="step-number" aria-hidden="true">3</div><h3>Launch</h3><p>We create content, campaigns or websites, and set up tracking with Google Tag Manager and GA4.</p></li>
+      <li class="col-md-6 col-lg-3 step reveal"><div class="step-number" aria-hidden="true">4</div><h3>Measure &amp; improve</h3><p>We review the data, explain what it means and improve what works — month after month.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== MEASUREMENT DEMO ===================== -->
+<section class="section">
+  <div class="container">
+    <div class="demo-panel reveal">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <p class="eyebrow eyebrow-light">Live GA4 demonstration</p>
+          <h2 class="section-title">This website is a working GA4 example</h2>
+          <p>Every important action on this site — button clicks, service enquiries, form submissions, article reading — sends a clear, privacy-safe event to the data layer. Google Tag Manager can then pass these events to Google Analytics 4, but only after you accept analytics cookies.</p>
+          <p class="mb-4">Want to see it? Add <code>?tracking_debug=1</code> to the address of any page to open a small panel listing each event as it happens.</p>
+          <div class="d-flex flex-wrap gap-3" data-track-zone="demo-panel">
+            <a class="btn btn-accent" href="index.html?tracking_debug=1" data-track="cta">Turn on the event viewer</a>
+            <a class="btn btn-outline-light" href="downloads/ga4-tracking-plan.csv" download>Download the tracking plan (CSV) <i class="bi bi-download" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <p class="small demo-label mb-3">Some of the events tracked</p>
+          <div>
+            <span class="event-chip"><i class="bi bi-cursor" aria-hidden="true"></i>cta_click</span>
+            <span class="event-chip"><i class="bi bi-briefcase" aria-hidden="true"></i>service_enquiry_click</span>
+            <span class="event-chip"><i class="bi bi-ui-checks" aria-hidden="true"></i>contact_form_start</span>
+            <span class="event-chip"><i class="bi bi-trophy" aria-hidden="true"></i>generate_lead</span>
+            <span class="event-chip"><i class="bi bi-envelope" aria-hidden="true"></i>email_click</span>
+            <span class="event-chip"><i class="bi bi-share" aria-hidden="true"></i>social_click</span>
+            <span class="event-chip"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>outbound_click</span>
+            <span class="event-chip"><i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i>document_download</span>
+            <span class="event-chip"><i class="bi bi-arrow-down-circle" aria-hidden="true"></i>article_scroll</span>
+            <span class="event-chip"><i class="bi bi-question-circle" aria-hidden="true"></i>faq_open</span>
+          </div>
+          <p class="small mt-3 mb-0">No names, email addresses, phone numbers or messages are ever sent to analytics.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CASE STUDIES (EXAMPLES) ===================== -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head text-center mb-5 reveal">
+      <p class="eyebrow">Example case studies</p>
+      <h2 class="section-title">How measurement can help different businesses</h2>
+      <p class="lead section-intro">These are <strong>illustrative examples</strong>, not real client results. They show the kind of questions good tracking can answer.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 reveal">
+        <article class="card-soft case-card">
+          <span class="badge-example">Example scenario</span>
+          <h3 class="h5">A Douala restaurant tracking table-booking enquiries</h3>
+          <dl>
+            <dt>Challenge</dt><dd>Posts were popular on social media, but the owner did not know which ones led to bookings.</dd>
+            <dt>Approach</dt><dd>Tagged social links with campaign parameters and tracked booking-button clicks with GTM and GA4.</dd>
+            <dt>What the business could learn</dt><dd>Which platforms, posts and days bring the most booking clicks — to plan future content.</dd>
+          </dl>
+        </article>
+      </div>
+      <div class="col-lg-4 reveal">
+        <article class="card-soft case-card">
+          <span class="badge-example">Example scenario</span>
+          <h3 class="h5">A training institute measuring course enquiries</h3>
+          <dl>
+            <dt>Challenge</dt><dd>Prospective students asked the same questions by phone; the website brought few enquiries.</dd>
+            <dt>Approach</dt><dd>Created clear FAQ and course pages (SEO and AEO) and marked the contact form success as a GA4 key event.</dd>
+            <dt>What the business could learn</dt><dd>Which course pages and search topics lead to enquiries, and where visitors drop off.</dd>
+          </dl>
+        </article>
+      </div>
+      <div class="col-lg-4 reveal">
+        <article class="card-soft case-card">
+          <span class="badge-example">Example scenario</span>
+          <h3 class="h5">An online shop testing AI-assisted email campaigns</h3>
+          <dl>
+            <dt>Challenge</dt><dd>One newsletter was sent to everyone, and it was hard to know who responded.</dd>
+            <dt>Approach</dt><dd>Segmented the list, used AI to draft subject-line options for human review, and tagged every email link.</dd>
+            <dt>What the business could learn</dt><dd>Which customer segments and messages lead to website visits and purchases.</dd>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LATEST INSIGHTS ===================== -->
+<section class="section">
+  <div class="container">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5 reveal">
+      <div>
+        <p class="eyebrow">Insights</p>
+        <h2 class="section-title mb-0">Practical guides for growing businesses</h2>
+      </div>
+      <a class="btn-link-arrow" href="insights.html">All insights <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card-soft card-hover article-card position-relative">
+          <div class="img-frame"><img src="assets/images/article-ga4.svg" width="800" height="450" alt="Illustration of an analytics card showing visitors, engagement and enquiries with a rising trend line" loading="lazy"></div>
+          <div class="article-meta mb-2"><span class="sample-label">Sample article</span><time datetime="2026-09-15">15 September 2026</time></div>
+          <h3 class="h5"><a class="stretched-link text-decoration-none text-reset" href="articles/ga4-for-small-businesses.html">GA4 for Small Businesses: What to Measure First</a></h3>
+          <p class="text-muted-2 mb-0">A beginner-friendly plan for Google Analytics 4: the five questions to answer first, the events that matter and how to avoid common mistakes.</p>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card-soft card-hover article-card position-relative">
+          <div class="img-frame"><img src="assets/images/article-seo-geo-aeo.svg" width="800" height="450" alt="Illustration of a search bar and search results next to an AI answer card that cites a source" loading="lazy"></div>
+          <div class="article-meta mb-2"><span class="sample-label">Sample article</span><time datetime="2026-10-06">6 October 2026</time></div>
+          <h3 class="h5"><a class="stretched-link text-decoration-none text-reset" href="articles/seo-geo-aeo-explained.html">SEO, GEO and AEO Explained: Being Found by Search Engines and AI</a></h3>
+          <p class="text-muted-2 mb-0">What search engine, generative engine and answer engine optimisation mean, how they differ, and practical steps any business can take.</p>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card-soft card-hover article-card position-relative">
+          <div class="img-frame"><img src="assets/images/article-ai-marketing.svg" width="800" height="450" alt="Illustration of an AI spark connected to content ideas, segmentation, automation and forecasting" loading="lazy"></div>
+          <div class="article-meta mb-2"><span class="sample-label">Sample article</span><time datetime="2026-11-03">3 November 2026</time></div>
+          <h3 class="h5"><a class="stretched-link text-decoration-none text-reset" href="articles/practical-ai-in-marketing.html">Practical Ways to Use AI in Your Marketing Without Losing Your Brand Voice</a></h3>
+          <p class="text-muted-2 mb-0">Realistic uses of AI for content, customer insight and automation — plus a simple review process to keep your marketing accurate and on-brand.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ PREVIEW ===================== -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2 class="section-title">Common questions</h2>
+        <p class="lead">Short answers to the questions business owners ask us most often.</p>
+        <a class="btn-link-arrow" href="services.html#faq">More questions about our services <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+      </div>
+      <div class="col-lg-8 reveal">
+    <div class="accordion faq" id="homeFaq" data-faq="home">
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="homeFaq-h0">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#homeFaq-c0" aria-expanded="false" aria-controls="homeFaq-c0">What does a digital marketing agency do?</button>
+        </h3>
+        <div id="homeFaq-c0" class="accordion-collapse collapse" aria-labelledby="homeFaq-h0" data-bs-parent="#homeFaq">
+          <div class="accordion-body">A digital marketing agency helps a business attract, convert and keep customers online. This usually includes strategy, social media, content, search optimisation, advertising, email marketing, websites and measuring results with analytics. <a href="services.html">See our services</a>.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="homeFaq-h1">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#homeFaq-c1" aria-expanded="false" aria-controls="homeFaq-c1">What is Google Analytics 4 and why does my business need it?</button>
+        </h3>
+        <div id="homeFaq-c1" class="accordion-collapse collapse" aria-labelledby="homeFaq-h1" data-bs-parent="#homeFaq">
+          <div class="accordion-body">Google Analytics 4 (GA4) is a free tool from Google that shows how people find and use your website: where visitors come from, which pages they view and which actions they take, such as sending an enquiry. It helps you see which marketing activities are working. <a href="articles/ga4-for-small-businesses.html">Read our GA4 guide for small businesses</a>.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="homeFaq-h2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#homeFaq-c2" aria-expanded="false" aria-controls="homeFaq-c2">What is the difference between SEO, GEO and AEO?</button>
+        </h3>
+        <div id="homeFaq-c2" class="accordion-collapse collapse" aria-labelledby="homeFaq-h2" data-bs-parent="#homeFaq">
+          <div class="accordion-body">SEO (search engine optimisation) helps your pages appear in search results. GEO (generative engine optimisation) helps AI tools such as chat assistants understand and accurately describe your business. AEO (answer engine optimisation) structures content as clear answers to the questions customers ask. All three rely on accurate, helpful and well-organised content. <a href="articles/seo-geo-aeo-explained.html">Learn more</a>.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header" id="homeFaq-h3">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#homeFaq-c3" aria-expanded="false" aria-controls="homeFaq-c3">How do you measure the results of a marketing campaign?</button>
+        </h3>
+        <div id="homeFaq-c3" class="accordion-collapse collapse" aria-labelledby="homeFaq-h3" data-bs-parent="#homeFaq">
+          <div class="accordion-body">We agree goals first, such as enquiries or sales, then track the actions that matter with Google Tag Manager and GA4. Campaign links are tagged so each channel can be compared. We report on trends and what to improve, rather than promising specific results.</div>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container">
+    <div class="cta-band reveal" data-track-zone="cta-band">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <h2>Ready to grow with digital marketing, data and AI?</h2>
+          <p class="mb-0">Book a free, no-obligation consultation. We will look at your goals and suggest practical next steps.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a class="btn btn-dark btn-lg" href="contact.html" data-track="cta">Start Your Digital Growth <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" data-track-zone="footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <a class="d-inline-flex align-items-center gap-2 mb-3 text-decoration-none" href="index.html">
+          <img src="assets/images/logo-mark.svg" alt="" width="40" height="40">
+          <span class="brand-text">TTSET Digital</span>
+        </a>
+        <p>A digital marketing and technology agency in Douala, Cameroon. We help businesses grow with clear strategy, useful content, measurable data and responsible AI.</p>
+        <ul class="social-links">
+            <li><a href="https://www.linkedin.com/" data-social="linkedin" aria-label="LinkedIn (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.facebook.com/" data-social="facebook" aria-label="Facebook (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-facebook" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.instagram.com/" data-social="instagram" aria-label="Instagram (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
+            <li><a href="https://x.com/" data-social="x" aria-label="X (Twitter) (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <nav aria-label="Footer: company" data-nav="footer">
+          <h2>Company</h2>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="ai-digital-marketing.html">AI in marketing</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy policy</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="col-6 col-lg-3">
+        <nav aria-label="Footer: services" data-nav="footer">
+          <h2>Services</h2>
+          <ul>
+              <li><a href="services.html#strategy">Digital marketing strategy</a></li>
+              <li><a href="services.html#social">Social media marketing</a></li>
+              <li><a href="services.html#content">Content creation and copywriting</a></li>
+              <li><a href="services.html#seo-geo-aeo">SEO, GEO and AEO</a></li>
+              <li><a href="services.html#analytics">GA4 and marketing analytics</a></li>
+              <li><a href="services.html#gtm">Google Tag Manager implementation</a></li>
+              <li><a href="services.html">All services</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="col-lg-3">
+        <h2>Contact</h2>
+        <ul>
+          <li><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:info@ttsetglobal.com" data-config="email">info@ttsetglobal.com</a></li>
+          <li data-config="phone-wrap" hidden><i class="bi bi-telephone me-2" aria-hidden="true"></i><a href="#">Phone</a></li>
+          <li><i class="bi bi-geo-alt me-2" aria-hidden="true"></i><span data-config="location">Douala, Cameroon</span></li>
+          <li><i class="bi bi-shield-lock me-2" aria-hidden="true"></i><button type="button" class="btn-footer-link" data-consent-open>Cookie settings</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="mb-0">&copy; <span data-year>2026</span> TTSET Digital. All rights reserved.</p>
+      <p class="mb-0">Sample demonstration website for GA4 and Google Tag Manager.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+<script src="assets/js/tracking.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

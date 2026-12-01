@@ -1,0 +1,19 @@
+event_name,source,when_it_fires,parameters,send_to_ga4,notes
+page_view,Google tag (automatic),Every page load after consent,page_location; page_title; content_group,Yes (automatic),Do not create a custom page_view tag (avoids duplicates)
+cta_click,Custom (dataLayer),Click on a main call-to-action button,button_text; link_url; cta_location; page_location,Yes,
+nav_click,Custom (dataLayer),Click on a header or footer navigation link,link_text; link_url; nav_location; page_location,Optional,Useful for navigation analysis
+service_card_click,Custom (dataLayer),Click on a service card on the homepage,service_name; link_url; page_location,Yes,
+service_view,Custom (dataLayer),A service section is at least 50% visible on the services page (once per service),service_name; page_location,Yes,
+service_enquiry_click,Custom (dataLayer),Click on an Enquire button for a service,service_name; button_text; link_url; page_location,Yes,
+contact_form_start,Custom (dataLayer),First interaction with the contact form,form_name; page_location,Yes,Disable enhanced measurement form interactions to avoid overlap
+generate_lead,Custom (dataLayer),Formspree confirms a successful submission,form_name; form_location; page_location,Yes - mark as KEY EVENT,Never fires on a failed submission
+contact_form_error,Custom (dataLayer),Validation / network / server / configuration error,form_name; error_type; page_location,Yes,No field values are sent
+email_click,Custom (dataLayer),Click on a mailto: link,contact_method; link_url (redacted to mailto); link_location; page_location,Yes,Email address is never sent
+phone_click,Custom (dataLayer),Click on a tel: link (only if a phone number is configured),contact_method; link_url (redacted to tel); link_location; page_location,Yes,Phone number is never sent
+social_click,Custom (dataLayer),Click on a social media profile link,social_network; link_url; link_location; page_location,Yes,
+outbound_click,Custom (dataLayer),Click on a link to another website (not social),link_url; link_domain; link_text; page_location,Optional,Overlaps with enhanced measurement 'click' - use one
+document_download,Custom (dataLayer),Click on a downloadable file link,file_name; file_extension; link_url; page_location,Optional,Overlaps with enhanced measurement 'file_download' - use one
+article_scroll,Custom (dataLayer),25/50/75/100% of an article body read,article_title; percent_scrolled; page_location,Yes,Articles only
+article_engaged,Custom (dataLayer),30 seconds on an article with the tab visible,article_title; engagement_seconds; page_location,Yes,Articles only
+faq_open,Custom (dataLayer),An FAQ question is expanded,faq_question; faq_section; page_location,Yes,
+consent_update,Custom (dataLayer),Visitor accepts or rejects analytics,analytics_consent,No,For GTM triggers only

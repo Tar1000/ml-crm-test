@@ -1,0 +1,6 @@
+# robots.txt — allows all search engines to crawl the site.
+# REPLACE the domain below with your production domain after deployment.
+User-agent: *
+Allow: /
+
+Sitemap: https://your-site.vercel.app/sitemap.xml

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+<title id="t">Illustration: a four-step growth roadmap</title><desc id="d">A planning board with four columns: discover, plan, launch and measure, ending with a rising trend line.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#064e3b"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".08"/></pattern></defs>
+<rect width="800" height="450" fill="url(#bg)"/><rect width="800" height="450" fill="url(#grid)"/>
+<circle cx="690" cy="70" r="140" fill="#facc15" opacity=".14"/><circle cx="90" cy="420" r="120" fill="#34d399" opacity=".18"/>
+<g transform="translate(110 70)">
+<rect width="580" height="310" rx="26" fill="#fff"/>
+<text x="34" y="52" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#1f2933">Growth roadmap</text>
+<g font-family="Arial,sans-serif" font-size="13" font-weight="700">
+<rect x="34" y="80" width="120" height="180" rx="16" fill="#ecfdf5"/><text x="50" y="108" fill="#065f46">1 Discover</text>
+<rect x="168" y="80" width="120" height="180" rx="16" fill="#ecfdf5"/><text x="184" y="108" fill="#065f46">2 Plan</text>
+<rect x="302" y="80" width="120" height="180" rx="16" fill="#ecfdf5"/><text x="318" y="108" fill="#065f46">3 Launch</text>
+<rect x="436" y="80" width="112" height="180" rx="16" fill="#fefce8"/><text x="452" y="108" fill="#713f12">4 Measure</text></g>
+<g fill="#a7f3d0"><rect x="50" y="126" width="88" height="34" rx="8"/><rect x="50" y="170" width="70" height="34" rx="8"/><rect x="184" y="126" width="88" height="34" rx="8"/><rect x="184" y="170" width="88" height="34" rx="8"/><rect x="184" y="214" width="60" height="34" rx="8"/><rect x="318" y="126" width="88" height="34" rx="8"/><rect x="318" y="170" width="76" height="34" rx="8"/></g>
+<path d="M452 236 L476 206 L496 218 L532 150" fill="none" stroke="#059669" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="532" cy="150" r="7" fill="#facc15"/></g>
+</svg>

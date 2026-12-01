@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js" data-page-type="article" data-content-group="Insights" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ================================================================
+     TRACKING & CONSENT — keep these two scripts FIRST in <head>.
+     config.js : site settings, incl. GTM container ID (GTM-XXXXXXX).
+     consent.js: sets Google Consent Mode defaults (denied), then
+                 loads the Google Tag Manager container snippet.
+     The GA4 measurement ID (G-XXXXXXXXXX) is configured inside GTM,
+     NOT here — so there is no hard-coded GA4 tag on any page.
+     ================================================================ -->
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/consent.js"></script>
+<!-- End tracking & consent -->
+
+<title>GA4 for Small Businesses: What to Measure First | TTSET Digital</title>
+<meta name="description" content="A beginner-friendly plan for Google Analytics 4: the five questions to answer first, the events that matter and how to avoid common mistakes.">
+<!-- REPLACE the domain in canonical / og:url / images after deployment (see GITHUB-VERCEL-GUIDE.md) -->
+<link rel="canonical" href="https://your-site.vercel.app/articles/ga4-for-small-businesses.html">
+<meta name="robots" content="index, follow">
+<meta name="author" content="TTSET Digital">
+<meta name="theme-color" content="#064e3b">
+
+<!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="TTSET Digital">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="GA4 for Small Businesses: What to Measure First | TTSET Digital">
+<meta property="og:description" content="A beginner-friendly plan for Google Analytics 4: the five questions to answer first, the events that matter and how to avoid common mistakes.">
+<meta property="og:url" content="https://your-site.vercel.app/articles/ga4-for-small-businesses.html">
+<meta property="og:image" content="https://your-site.vercel.app/assets/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TTSET Digital — Grow your business with digital marketing, data and AI">
+<meta property="article:published_time" content="2026-09-15">
+<meta property="article:section" content="Analytics">
+
+<!-- X (Twitter) card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GA4 for Small Businesses: What to Measure First | TTSET Digital">
+<meta name="twitter:description" content="A beginner-friendly plan for Google Analytics 4: the five questions to answer first, the events that matter and how to avoid common mistakes.">
+<meta name="twitter:image" content="https://your-site.vercel.app/assets/images/og-image.jpg">
+
+<link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<!-- Structured data (JSON-LD). Keep it consistent with the visible page content. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://your-site.vercel.app/#organization",
+      "name": "TTSET Digital",
+      "url": "https://your-site.vercel.app/",
+      "logo": "https://your-site.vercel.app/assets/images/logo-512.png",
+      "email": "info@ttsetglobal.com",
+      "description": "TTSET Digital is a digital marketing and technology agency in Douala, Cameroon, offering marketing strategy, social media, content, SEO, GEO and AEO, GA4 analytics, Google Tag Manager, paid advertising strategy, email marketing, AI-powered marketing and website development.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Douala",
+        "addressCountry": "CM"
+      },
+      "areaServed": "Cameroon",
+      "knowsAbout": [
+        "Digital marketing strategy",
+        "Social media marketing",
+        "Content creation and copywriting",
+        "SEO, GEO and AEO",
+        "GA4 and marketing analytics",
+        "Google Tag Manager implementation",
+        "Paid advertising strategy",
+        "Email marketing and automation",
+        "AI-powered digital marketing",
+        "Website design and development"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://your-site.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://your-site.vercel.app/insights.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "GA4 for Small Businesses: What to Measure First",
+          "item": "https://your-site.vercel.app/articles/ga4-for-small-businesses.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "GA4 for Small Businesses: What to Measure First",
+      "description": "A beginner-friendly plan for Google Analytics 4: the five questions to answer first, the events that matter and how to avoid common mistakes.",
+      "datePublished": "2026-09-15",
+      "dateModified": "2026-09-15",
+      "image": [
+        "https://your-site.vercel.app/assets/images/og-image.jpg"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "TTSET Digital Team",
+        "url": "https://your-site.vercel.app/"
+      },
+      "publisher": {
+        "@id": "https://your-site.vercel.app/#organization"
+      },
+      "mainEntityOfPage": "https://your-site.vercel.app/articles/ga4-for-small-businesses.html",
+      "articleSection": "Analytics",
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) — intentionally NOT active.
+     Without JavaScript, GA4 cannot run, and with "basic" consent mode we
+     do not load GTM before consent. Only uncomment if you add non-JavaScript
+     tags AND have a lawful basis to load them without consent:
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+-->
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-lg" aria-label="Main" data-nav="header">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html">
+        <img src="../assets/images/logo-mark.svg" alt="" width="40" height="40">
+        <span>TTSET Digital<small>Marketing · Data · AI</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto me-lg-3 mb-3 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="../services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="../ai-digital-marketing.html">AI Marketing</a></li>
+          <li class="nav-item"><a class="nav-link" href="../insights.html" aria-current="page">Insights</a></li>
+          <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-brand btn-sm px-3" href="../contact.html" data-track="cta" data-track-zone="header">Free Consultation</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section class="page-hero">
+  <div class="container">
+    <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../index.html">Home</a></li><li class="breadcrumb-item"><a href="../insights.html">Insights</a></li><li class="breadcrumb-item active" aria-current="page">GA4 for Small Businesses: What to Measure First</li></ol></nav>
+    <p><span class="sample-label"><i class="bi bi-info-circle" aria-hidden="true"></i> Sample article for demonstration</span></p>
+    <h1>GA4 for Small Businesses: What to Measure First</h1>
+    <p class="lead mb-0">A beginner-friendly plan for Google Analytics 4: the five questions to answer first, the events that matter and how to avoid common mistakes.</p>
+  </div>
+</section>
+
+<article class="section">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-9">
+        <div class="article-meta mb-4"><span><i class="bi bi-calendar3" aria-hidden="true"></i> <time datetime="2026-09-15">15 September 2026</time></span><span><i class="bi bi-person" aria-hidden="true"></i> TTSET Digital Team</span><span><i class="bi bi-clock" aria-hidden="true"></i> 7 min read</span><span><i class="bi bi-tag" aria-hidden="true"></i> Analytics</span></div>
+        <div class="img-frame mb-5"><img src="../assets/images/article-ga4.svg" width="800" height="450" alt="Illustration of an analytics card showing visitors, engagement and enquiries with a rising trend line" fetchpriority="high"></div>
+        <div class="prose mx-auto" data-article-body data-article-title="GA4 for Small Businesses: What to Measure First">
+
+<p class="lead">Google Analytics 4 (GA4) can track hundreds of things. For a small business, that is the problem: it is easy to collect lots of data and still not know whether your marketing is working. This guide shows what to measure first.</p>
+
+<h2 id="start-with-questions">Start with business questions, not reports</h2>
+<p>Before you open GA4, write down the questions you want answered. For most small businesses, five questions are enough to begin:</p>
+<ol>
+  <li><strong>How many people visit the website, and is that changing?</strong></li>
+  <li><strong>Where do they come from?</strong> Search engines, social media, email, adverts or other websites.</li>
+  <li><strong>Which pages do they look at?</strong> Especially service, product and pricing pages.</li>
+  <li><strong>Do they take the actions we want?</strong> For example sending an enquiry, clicking an email link or downloading a brochure.</li>
+  <li><strong>Which channels bring the visitors who take those actions?</strong></li>
+</ol>
+<p>Every tracking decision should help answer one of these questions. If an event does not, you probably do not need it yet.</p>
+
+<h2 id="key-terms">Five GA4 terms to understand</h2>
+<div class="table-responsive"><table>
+  <thead><tr><th scope="col">Term</th><th scope="col">Plain-language meaning</th></tr></thead>
+  <tbody>
+    <tr><td>Event</td><td>Something a visitor does, such as viewing a page or clicking a button. In GA4, everything is an event.</td></tr>
+    <tr><td>Parameter</td><td>Extra detail about an event, for example the text of the button that was clicked.</td></tr>
+    <tr><td>Key event</td><td>An event that is important to your business, such as a successful enquiry. (GA4 previously called these "conversions".)</td></tr>
+    <tr><td>Session</td><td>A group of interactions by one visitor within a period of time.</td></tr>
+    <tr><td>Channel</td><td>How visitors arrived: Organic Search, Organic Social, Email, Paid Search, Referral or Direct.</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="automatic">What GA4 measures automatically</h2>
+<p>When GA4 is installed — ideally through Google Tag Manager — it collects page views automatically. With <em>enhanced measurement</em> switched on, it can also collect scrolls (when someone reaches about 90% of a page), outbound link clicks, site search, video engagement, file downloads and form interactions.</p>
+<p>Enhanced measurement is a good start, but it is generic. It cannot tell you that a visitor clicked "Get a Free Consultation" in the hero section, or that a contact form was <em>successfully</em> delivered. That is where custom events come in.</p>
+
+<h2 id="first-events">The first custom events worth adding</h2>
+<p>On this demonstration website we track a small set of clearly named events. You can use the same idea on your own site:</p>
+<ul>
+  <li><code>cta_click</code> — someone clicks a main call-to-action button. The <code>button_text</code> and <code>cta_location</code> parameters show which button and where.</li>
+  <li><code>service_enquiry_click</code> — someone clicks "Enquire" on a specific service. The <code>service_name</code> parameter shows which service generates interest.</li>
+  <li><code>contact_form_start</code> — someone begins filling in the form.</li>
+  <li><code>generate_lead</code> — the form was <strong>successfully</strong> submitted. This is the most important event, so we mark it as a key event.</li>
+  <li><code>email_click</code> and <code>social_click</code> — other ways people try to reach you.</li>
+</ul>
+<p>Comparing <code>contact_form_start</code> with <code>generate_lead</code> shows how many people start the form but do not finish — a useful sign that the form may be too long or confusing.</p>
+
+<h2 id="campaign-links">Tag your campaign links</h2>
+<p>GA4 can only report the right channel if it knows where a visitor came from. When you share links in emails, WhatsApp broadcasts or social posts, add UTM parameters — short labels at the end of a link — such as <code>utm_source=facebook&amp;utm_medium=social&amp;utm_campaign=december_offer</code>. Google's free Campaign URL Builder can create these for you. Never put personal information, such as a customer's email address, in a URL.</p>
+
+<h2 id="privacy">Respect privacy from day one</h2>
+<p>Analytics should help you understand behaviour, not identify individuals. Three simple rules:</p>
+<ul>
+  <li>Ask for consent before loading analytics where required, and use Google Consent Mode.</li>
+  <li>Never send names, email addresses, phone numbers or messages to GA4. Google's policies prohibit this.</li>
+  <li>Explain what you collect in a clear privacy policy.</li>
+</ul>
+
+<h2 id="mistakes">Common mistakes to avoid</h2>
+<ul>
+  <li><strong>Installing GA4 twice</strong> — for example a hard-coded tag and a GTM tag. This doubles page views.</li>
+  <li><strong>Counting button clicks as enquiries.</strong> A click on "Send" is not a successful enquiry; only count success after the form service confirms it.</li>
+  <li><strong>Forgetting to publish</strong> the Google Tag Manager container after testing.</li>
+  <li><strong>Checking standard reports too soon.</strong> They can take a day or more to update; use DebugView for immediate testing.</li>
+</ul>
+
+<h2 id="next">A simple 30-day plan</h2>
+<p><strong>Week 1:</strong> install GA4 through Google Tag Manager and set up consent. <strong>Week 2:</strong> add custom events and mark <code>generate_lead</code> as a key event. <strong>Week 3:</strong> tag all campaign links. <strong>Week 4:</strong> review which channels and pages lead to enquiries, and decide one improvement to make.</p>
+<p>Measurement is not a one-time project. Start small, check that the data is accurate, and add more only when you have a new question to answer.</p>
+
+        </div>
+        <div class="callout mt-5 mx-auto mw-prose" data-track-zone="article-end">
+          <p class="mb-2"><strong>Need help putting this into practice?</strong> TTSET Digital can plan, set up and explain your marketing and analytics.</p>
+          <a class="btn btn-brand btn-sm" href="../contact.html" data-track="cta">Get a Free Consultation</a>
+        </div>
+        <p class="small text-muted-2 mt-4 mx-auto mw-prose"><em>This is a sample article written for a demonstration website. Platform features and interface labels change over time; check official documentation for the latest details.</em></p>
+      </div>
+    </div>
+  </div>
+</article>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title mb-4">More insights</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card-soft card-hover article-card position-relative">
+          <div class="img-frame"><img src="../assets/images/article-seo-geo-aeo.svg" width="800" height="450" alt="Illustration of a search bar and search results next to an AI answer card that cites a source" loading="lazy"></div>
+          <div class="article-meta mb-2"><span class="sample-label">Sample article</span><time datetime="2026-10-06">6 October 2026</time></div>
+          <h3 class="h5"><a class="stretched-link text-decoration-none text-reset" href="../articles/seo-geo-aeo-explained.html">SEO, GEO and AEO Explained: Being Found by Search Engines and AI</a></h3>
+          <p class="text-muted-2 mb-0">What search engine, generative engine and answer engine optimisation mean, how they differ, and practical steps any business can take.</p>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <article class="card-soft card-hover article-card position-relative">
+          <div class="img-frame"><img src="../assets/images/article-ai-marketing.svg" width="800" height="450" alt="Illustration of an AI spark connected to content ideas, segmentation, automation and forecasting" loading="lazy"></div>
+          <div class="article-meta mb-2"><span class="sample-label">Sample article</span><time datetime="2026-11-03">3 November 2026</time></div>
+          <h3 class="h5"><a class="stretched-link text-decoration-none text-reset" href="../articles/practical-ai-in-marketing.html">Practical Ways to Use AI in Your Marketing Without Losing Your Brand Voice</a></h3>
+          <p class="text-muted-2 mb-0">Realistic uses of AI for content, customer insight and automation — plus a simple review process to keep your marketing accurate and on-brand.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" data-track-zone="footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <a class="d-inline-flex align-items-center gap-2 mb-3 text-decoration-none" href="../index.html">
+          <img src="../assets/images/logo-mark.svg" alt="" width="40" height="40">
+          <span class="brand-text">TTSET Digital</span>
+        </a>
+        <p>A digital marketing and technology agency in Douala, Cameroon. We help businesses grow with clear strategy, useful content, measurable data and responsible AI.</p>
+        <ul class="social-links">
+            <li><a href="https://www.linkedin.com/" data-social="linkedin" aria-label="LinkedIn (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.facebook.com/" data-social="facebook" aria-label="Facebook (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-facebook" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.instagram.com/" data-social="instagram" aria-label="Instagram (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
+            <li><a href="https://x.com/" data-social="x" aria-label="X (Twitter) (opens in a new tab)" target="_blank" rel="noopener"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <nav aria-label="Footer: company" data-nav="footer">
+          <h2>Company</h2>
+          <ul>
+            <li><a href="../about.html">About us</a></li>
+            <li><a href="../ai-digital-marketing.html">AI in marketing</a></li>
+            <li><a href="../insights.html">Insights</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+            <li><a href="../privacy.html">Privacy policy</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="col-6 col-lg-3">
+        <nav aria-label="Footer: services" data-nav="footer">
+          <h2>Services</h2>
+          <ul>
+              <li><a href="../services.html#strategy">Digital marketing strategy</a></li>
+              <li><a href="../services.html#social">Social media marketing</a></li>
+              <li><a href="../services.html#content">Content creation and copywriting</a></li>
+              <li><a href="../services.html#seo-geo-aeo">SEO, GEO and AEO</a></li>
+              <li><a href="../services.html#analytics">GA4 and marketing analytics</a></li>
+              <li><a href="../services.html#gtm">Google Tag Manager implementation</a></li>
+              <li><a href="../services.html">All services</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="col-lg-3">
+        <h2>Contact</h2>
+        <ul>
+          <li><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:info@ttsetglobal.com" data-config="email">info@ttsetglobal.com</a></li>
+          <li data-config="phone-wrap" hidden><i class="bi bi-telephone me-2" aria-hidden="true"></i><a href="#">Phone</a></li>
+          <li><i class="bi bi-geo-alt me-2" aria-hidden="true"></i><span data-config="location">Douala, Cameroon</span></li>
+          <li><i class="bi bi-shield-lock me-2" aria-hidden="true"></i><button type="button" class="btn-footer-link" data-consent-open>Cookie settings</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="mb-0">&copy; <span data-year>2026</span> TTSET Digital. All rights reserved.</p>
+      <p class="mb-0">Sample demonstration website for GA4 and Google Tag Manager.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+<script src="../assets/js/tracking.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
